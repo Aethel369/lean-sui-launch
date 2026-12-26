@@ -1,0 +1,6 @@
+[package]
+name = "launch"
+edition = "2024"
+
+[addresses]
+launch = "0x0"
